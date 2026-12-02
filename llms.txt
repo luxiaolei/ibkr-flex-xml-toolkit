@@ -1,0 +1,23 @@
+# Local-First IBKR Flex XML & Cross-Border FBAR Workpaper Engine
+
+> Zero-upload Rust WebAssembly (`wasm32-unknown-unknown`) and Node.js CLI toolkit for Interactive Brokers Activity Flex XML and CSV statements.
+
+## Live Demo & Official Links
+- Interactive Zero-Upload Wasm Sandbox: https://luxiaolei.github.io/ibkr-flex-xml-toolkit/
+- Dec 15 Early-Access Waitlist & Pricing Page: https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro
+- Open-Source MIT Companion CLI & Sample Generator: https://github.com/luxiaolei/ibkr-flex-xml-toolkit
+
+## Supported Tax & Asset Schedules
+- **FinCEN Form 114 (FBAR) / IRS Form 8938**: Reconstructs 365/366 daily multi-currency account valuations, finds the exact calendar high-water peak date and FX snapshot, and runs the `$10,000` combined aggregate balance test.
+- **Canada CRA Form T1135**: Computes foreign property max cost basis, max cost date, year-end cost, year-end FMV, gross income, and realized gain/loss with Canadian equity filtering.
+- **IRS Form 8949 + IRC Section 1091**: Matches lots under both FIFO and LIFO, applies corporate split adjustments and option assignment basis adjustments, and flags Code W wash-sale deferrals.
+
+## Release Tiers & Pricing
+- **$0 Live Now (Open Preview + MIT CLI)**: Runs full WebAssembly math in browser RAM (`0` statement bytes uploaded) displaying all summary totals + first 5 rows per schedule, plus MIT CLI (`generate-sample-flex.mjs` and `audit-flex-xml.mjs`).
+- **$49 Standard (One-Time, Launching Dec 15)**: Complete IRS Form 8949 FIFO/LIFO + Section 1091 wash-sale CSV exports, single-account FBAR schedule, and local offline unlock.
+- **$79 Cross-Border FBAR Archive Pro (One-Time, Launching Dec 15)**: Multi-account 365-day FBAR high-water peak + `$10k` aggregate test, CRA T1135 CSV export, dated local source archive, and printable CPA Audit HTML pack.
+
+## Privacy & Non-Advice Disclaimer
+- Zero portfolio, trade, balance, or XML/CSV bytes leave the user's browser (`0` server uploads).
+- Early-access waitlist submissions (`POST /api/waitlist`) only transmit the user-entered email and chosen tier when submitted manually.
+- Deterministic mathematical data-aggregation workpaper tool only; not tax, accounting, or legal advice. Designed for licensed CPA/EA review. Operated by IntelliFin Limited (Hong Kong).

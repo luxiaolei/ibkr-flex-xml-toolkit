@@ -539,7 +539,7 @@ td.num, th.num {
   background: var(--ledger-white);
   border: 1px solid var(--ledger-rule);
   border-radius: 12px;
-  max-width: 720px;
+  max-width: 920px;
   width: 100%;
   max-height: 92dvh;
   overflow-y: auto;
@@ -555,9 +555,75 @@ td.num, th.num {
 
 .pricing-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
   margin: 16px 0;
+}
+
+.tier-list-mini {
+  margin: 8px 0 10px;
+  padding-left: 16px;
+  font-size: 12px;
+  color: var(--slate-muted);
+}
+
+.tier-list-mini li {
+  margin-bottom: 4px;
+}
+
+.waitlist-box {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--ledger-rule);
+}
+
+.waitlist-form {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 6px;
+}
+
+.waitlist-form-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.waitlist-form input,
+.waitlist-form select,
+.waitlist-form-inline input,
+.waitlist-form-inline select {
+  padding: 8px 10px;
+  border: 1px solid var(--ledger-rule);
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  background: var(--ledger-white);
+  color: var(--ink);
+}
+
+.waitlist-form-inline input {
+  flex: 2 1 200px;
+}
+
+.waitlist-form-inline select {
+  flex: 1 1 190px;
+}
+
+.waitlist-status {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--slate-muted);
+  min-height: 16px;
+}
+
+.hero-card-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 8px;
 }
 
 .price-box {

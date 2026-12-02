@@ -4,6 +4,55 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Local-First IBKR Flex XML &amp; FBAR Workpaper Demo (0 Bytes Uploaded)</title>
+  <meta name="description" content="Zero-upload local WebAssembly calculator for Interactive Brokers Flex XML: Form 8949 FIFO/LIFO and Wash Sales ($49 Standard) plus 365-day FinCEN FBAR high-water peak, CRA T1135, and CPA Audit Archive ($79 Pro, Dec 15)." />
+  <link rel="canonical" href="https://luxiaolei.github.io/ibkr-flex-xml-toolkit/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Local-First IBKR Flex XML &amp; FBAR Workpaper Demo (0 Bytes Uploaded)" />
+  <meta property="og:description" content="Run multi-currency IBKR Flex XML inside local browser WebAssembly RAM with zero server uploads. Launching $49 Standard and $79 Cross-Border FBAR Archive Pro on Dec 15." />
+  <meta property="og:url" content="https://luxiaolei.github.io/ibkr-flex-xml-toolkit/" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Local-First IBKR Flex XML & Cross-Border FBAR Workpaper Engine",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web, WebAssembly, Windows, macOS, Linux",
+      "url": "https://luxiaolei.github.io/ibkr-flex-xml-toolkit/",
+      "sameAs": [
+        "https://github.com/luxiaolei/ibkr-flex-xml-toolkit",
+        "https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro"
+      ],
+      "description": "Local-first Rust WebAssembly and CLI workpaper engine for Interactive Brokers Flex XML/CSV statements producing Form 8949 FIFO/LIFO, Section 1091 wash sales, FinCEN FBAR 365-day peak valuation, CRA T1135, and CPA audit HTML with zero bytes uploaded.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "name": "Local Wasm Preview & MIT Pre-Flight CLI",
+          "availability": "https://schema.org/InStock",
+          "url": "https://luxiaolei.github.io/ibkr-flex-xml-toolkit/"
+        },
+        {
+          "@type": "Offer",
+          "price": "49.00",
+          "priceCurrency": "USD",
+          "name": "Standard: IRS Form 8949 FIFO/LIFO + Section 1091 Wash Sales",
+          "availability": "https://schema.org/PreOrder",
+          "availabilityStarts": "2026-12-15",
+          "url": "https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro"
+        },
+        {
+          "@type": "Offer",
+          "price": "79.00",
+          "priceCurrency": "USD",
+          "name": "Cross-Border FBAR Archive Pro: 365-Day High-Water Peak + $10k Aggregate + CRA T1135 + Dated Archive + CPA Audit HTML",
+          "availability": "https://schema.org/PreOrder",
+          "availabilityStarts": "2026-12-15",
+          "url": "https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro"
+        }
+      ]
+    }
+  </script>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -27,11 +76,29 @@
         </p>
       </div>
       <div class="license-pill" id="license-status-card">
-        <div class="license-label">Open Preview + MIT Toolkit</div>
+        <div class="license-label">Open Preview Today + Dec 15 Early Access</div>
         <div class="license-state" id="license-state-text">Free Preview (Summary + 5 Sample Rows)</div>
-        <p class="tier-caption">All lots &amp; multi-currency FX peaks parse locally in Wasm RAM. Follow GitHub for Dec 15 Pro Archive release.</p>
-        <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-primary btn-full">Open MIT CLI Repo (GitHub)</a>
-        <button type="button" id="open-unlock-btn" class="btn btn-secondary btn-full" style="margin-top:8px;">Preview Dec 15 Pro Archive Info</button>
+        <ul class="tier-list-mini">
+          <li><strong>$0 Live Now:</strong> Full Wasm math + 5-row preview + MIT CLI</li>
+          <li><strong>$49 Standard (Dec 15):</strong> Full Form 8949 FIFO/LIFO + Wash Sales</li>
+          <li><strong>$79 FBAR Pro (Dec 15):</strong> 365-Day Peak + $10k + T1135 + Archive</li>
+        </ul>
+        <div class="waitlist-box">
+          <div class="license-label">Join Dec 15 Early-Access List</div>
+          <form id="hero-waitlist-form" class="waitlist-form" data-waitlist-form="github-pages-hero">
+            <input type="email" name="email" required placeholder="you@domain.com" aria-label="Email for Dec 15 launch alert" />
+            <select name="tier" aria-label="Select release tier">
+              <option value="ibkr_fbar_pro_79">$79 Cross-Border FBAR Archive Pro</option>
+              <option value="ibkr_standard_49">$49 Standard (Form 8949 + Wash Sales)</option>
+            </select>
+            <button type="submit" class="btn btn-primary btn-full btn-sm">Notify Me on Dec 15</button>
+          </form>
+          <div class="waitlist-status" data-waitlist-status role="status" aria-live="polite"></div>
+        </div>
+        <div class="hero-card-links">
+          <button type="button" id="open-unlock-btn" class="btn btn-secondary btn-sm">Compare Tiers</button>
+          <a href="https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">/ibkr-pro Page</a>
+        </div>
       </div>
     </div>
   </header>
@@ -205,34 +272,58 @@
   <div id="unlock-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="unlock-modal-title">
     <div class="modal-card">
       <div class="modal-head">
-        <h3 id="unlock-modal-title">Full Export &amp; Archive Pack Launching December 15</h3>
+        <h3 id="unlock-modal-title">Open Preview Live Now &middot; Full Export Archive Dec 15</h3>
         <button type="button" id="close-unlock-btn" class="btn btn-ghost btn-sm" aria-label="Close">&times;</button>
       </div>
       <p class="muted">
-        Full CSV &amp; CPA Audit HTML unlock opens December 15. Until launch, run unlimited local previews right here or use the free MIT CLI toolkit on GitHub (`generate-sample-flex.mjs` + `audit-flex-xml.mjs`).
+        All statement math stays 100% inside local browser WebAssembly memory (0 XML bytes uploaded). Full CSV exports and dated CPA Audit HTML packs unlock December 15.
       </p>
 
       <div class="pricing-grid">
         <div class="price-box">
-          <div class="price-tier">MIT Open-Source CLI (Live Now)</div>
+          <div class="price-tier">MIT CLI &amp; Preview (Live Now)</div>
           <div class="price-num">$0</div>
           <ul>
-            <li>Synthetic Flex XML generator</li>
-            <li>Zero-upload statement pre-flight check</li>
-            <li>Runs locally via Node.js</li>
+            <li>Zero-upload browser Wasm summary + 5 sample rows</li>
+            <li>Synthetic Flex XML generator + validator CLI</li>
+            <li>Runs offline locally via Node.js</li>
           </ul>
-          <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-secondary btn-full">Open GitHub Toolkit</a>
+          <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-secondary btn-full btn-sm">Open GitHub MIT CLI</a>
+        </div>
+        <div class="price-box">
+          <div class="price-tier">Standard (Dec 15 Launch)</div>
+          <div class="price-num">$49 <span class="muted">one-time</span></div>
+          <ul>
+            <li>Complete IRS Form 8949 FIFO &amp; LIFO CSVs</li>
+            <li>Section 1091 Code W wash-sale deferral reconciliation</li>
+            <li>Single-account FBAR valuation summary</li>
+          </ul>
+          <button type="button" class="btn btn-secondary btn-full btn-sm" data-select-modal-tier="ibkr_standard_49">Select $49 Standard</button>
         </div>
         <div class="price-box price-box-pro">
           <div class="price-tier">Cross-Border FBAR Archive Pro (Dec 15)</div>
-          <div class="price-num">From $49</div>
+          <div class="price-num">$79 <span class="muted">one-time</span></div>
           <ul>
-            <li>Unlimited multi-account FBAR high-water &amp; $10k aggregate tests</li>
-            <li>Full Form 8949 FIFO/LIFO + CRA T1135 CSVs</li>
+            <li>365-day FinCEN FBAR high-water peak + $10k aggregate test</li>
+            <li>Canada CRA T1135 foreign property CSV</li>
             <li>Dated local source archive + printable CPA Audit HTML</li>
           </ul>
-          <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-primary btn-full">Watch Repo for Dec 15 Release</a>
+          <button type="button" class="btn btn-primary btn-full btn-sm" data-select-modal-tier="ibkr_fbar_pro_79">Select $79 FBAR Archive Pro</button>
         </div>
+      </div>
+
+      <div class="waitlist-box">
+        <strong>Dec 15 Early-Access Email Notice</strong>
+        <p class="muted" style="margin:4px 0 8px;">Reserve your launch link below. Zero statement/XML data is transmitted; only your email and selected tier are saved.</p>
+        <form id="modal-waitlist-form" class="waitlist-form-inline" data-waitlist-form="github-pages-modal">
+          <input type="email" name="email" required placeholder="you@domain.com" aria-label="Email for Dec 15 launch alert" />
+          <select id="modal-waitlist-tier" name="tier" aria-label="Select release tier">
+            <option value="ibkr_fbar_pro_79">$79 Cross-Border FBAR Archive Pro</option>
+            <option value="ibkr_standard_49">$49 Standard (Form 8949 + Wash Sales)</option>
+          </select>
+          <button type="submit" class="btn btn-primary btn-sm">Reserve Access</button>
+        </form>
+        <div class="waitlist-status" data-waitlist-status role="status" aria-live="polite"></div>
       </div>
 
       <div class="activate-box hidden">
@@ -246,9 +337,71 @@
 
   <footer class="footer container">
     <div>Deterministic mathematical data-aggregation workpaper tool only. Not tax, accounting, or legal advice. For review by a licensed CPA/EA.</div>
-    <div>Licensor: IntelliFin Limited (Hong Kong) &middot; Aggregate liability strictly limited to software purchase price.</div>
+    <div>
+      Licensor: IntelliFin Limited (Hong Kong) &middot;
+      <a href="https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro" target="_blank" rel="noopener">Dec 15 Waitlist</a> &middot;
+      <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener">MIT GitHub</a> &middot;
+      <a href="./llms.txt" target="_blank" rel="noopener">llms.txt</a>
+    </div>
   </footer>
 
   <script src="./app.js"></script>
+  <script>
+    (function () {
+      var endpoint = "https://money-scout-cws-license.ab-claudecodegate.workers.dev/api/waitlist";
+      var modalTier = document.getElementById("modal-waitlist-tier");
+      document.querySelectorAll("[data-select-modal-tier]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (modalTier) modalTier.value = btn.getAttribute("data-select-modal-tier") || "ibkr_fbar_pro_79";
+          var emailInput = document.querySelector("#modal-waitlist-form input[name='email']");
+          if (emailInput) emailInput.focus();
+        });
+      });
+      document.querySelectorAll("form[data-waitlist-form]").forEach(function (form) {
+        form.addEventListener("submit", async function (ev) {
+          ev.preventDefault();
+          var emailInput = form.querySelector("input[name='email']");
+          var tierSelect = form.querySelector("select[name='tier']");
+          var submitBtn = form.querySelector("button[type='submit']");
+          var statusEl = form.parentElement ? form.parentElement.querySelector("[data-waitlist-status]") : null;
+          var email = (emailInput && emailInput.value ? emailInput.value : "").trim();
+          var tier = (tierSelect && tierSelect.value) || "ibkr_fbar_pro_79";
+          var source = form.getAttribute("data-waitlist-form") || "github-pages";
+          if (submitBtn) submitBtn.disabled = true;
+          if (statusEl) {
+            statusEl.style.color = "var(--slate-muted)";
+            statusEl.textContent = "Reserving early access...";
+          }
+          try {
+            var res = await fetch(endpoint, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", Accept: "application/json" },
+              body: JSON.stringify({ email: email, tier: tier, source: source })
+            });
+            var data = await res.json();
+            if (!res.ok || !data.ok) {
+              if (statusEl) {
+                statusEl.style.color = "var(--loss-crimson)";
+                statusEl.textContent = data.message || "Could not save early-access request.";
+              }
+            } else {
+              if (statusEl) {
+                statusEl.style.color = "var(--gain-emerald)";
+                statusEl.textContent = data.message || "Added to Dec 15 Early-Access list.";
+              }
+              if (emailInput) emailInput.value = "";
+            }
+          } catch (err) {
+            if (statusEl) {
+              statusEl.style.color = "var(--loss-crimson)";
+              statusEl.textContent = String(err);
+            }
+          } finally {
+            if (submitBtn) submitBtn.disabled = false;
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
