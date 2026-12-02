@@ -28,7 +28,7 @@ We are shipping the deterministic **Rust → WebAssembly (`wasm32-unknown-unknow
 - CRA T1135 max cost basis & year-end FMV schedule
 - IRS Form 8949 FIFO + LIFO + Section 1091 Wash Sale CSV workpapers for CPA review
 
-*Follow [luxiaolei](https://github.com/luxiaolei) or watch this repository for the December 15 public Cloudflare Pages launch (`$29` Single Tax Year / `$49` Multi-Account Pro).*
+*Follow [luxiaolei](https://github.com/luxiaolei) or join the [IBKR-ZeroTax Launch Waitlist](https://tools.intellifin.org/ibkr-pro) for the December 15 public Cloudflare Pages launch (`$49` Single-Account Pro / `$79` Cross-Border Archive Pro).*
 
 ## Quick Start (100% Offline CLI)
 
@@ -45,7 +45,7 @@ node scripts/audit-flex-xml.mjs --file ./sample-ibkr-2025.xml
 
 ---
 More zero-server/developer utilities by **IntelliFin Limited** (HK):
-- [Lemon Squeezy `/v1/licenses/*` → Stripe Migration Spec](https://github.com/luxiaolei/lemon-squeezy-stripe-license-spec) · Live Hub: https://money-scout-cws-license.ab-claudecodegate.workers.dev/
+- [Lemon Squeezy `/v1/licenses/*` → Stripe Migration Spec](https://github.com/luxiaolei/lemon-squeezy-stripe-license-spec) · Live Hub: https://tools.intellifin.org/
 - [B2B Permits & SEC Form D MCP + n8n Workflows](https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows)
 - [Meta Ad Library CSV Toolkit](https://github.com/luxiaolei/meta-ad-library-csv-toolkit) · [Amazon ASIN/BSR Auditor](https://github.com/luxiaolei/amazon-asin-bsr-fee-auditor)
 
