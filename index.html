@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local-First IBKR Flex XML &amp; FBAR Workpaper Demo (0 Bytes Uploaded)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="disclaimer-bar" role="note" aria-label="Legal Disclaimer">
+    <strong>Workpaper Disclaimer:</strong>
+    Deterministic mathematical data-aggregation workpaper tool only. Not tax, accounting, or legal advice. For review by a licensed CPA/EA.
+  </div>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="badge-row">
+          <span class="badge badge-wasm">Rust WebAssembly Core</span>
+          <span class="badge badge-privacy">0 Bytes Uploaded &middot; Verify in DevTools F12</span>
+          <span id="wasm-status-badge" class="badge badge-loading">Loading Wasm Engine...</span>
+        </div>
+        <h1>Local-First IBKR Flex XML &amp; FBAR Workpaper Demo</h1>
+        <p class="subtitle">
+          Zero bytes leave your browser. Deterministic WebAssembly engine for Interactive Brokers Activity Flex XML &amp; CSV:
+          <strong>FinCEN FBAR (365-Day High-Water Peak &amp; $10k Aggregate Test)</strong>, <strong>CRA T1135</strong>, <strong>IRS Form 8949 (FIFO + LIFO)</strong>, and <strong>Section 1091 Wash Sales</strong>.
+        </p>
+      </div>
+      <div class="license-pill" id="license-status-card">
+        <div class="license-label">Open Preview + MIT Toolkit</div>
+        <div class="license-state" id="license-state-text">Free Preview (Summary + 5 Sample Rows)</div>
+        <p class="tier-caption">All lots &amp; multi-currency FX peaks parse locally in Wasm RAM. Follow GitHub for Dec 15 Pro Archive release.</p>
+        <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-primary btn-full">Open MIT CLI Repo (GitHub)</a>
+        <button type="button" id="open-unlock-btn" class="btn btn-secondary btn-full" style="margin-top:8px;">Preview Dec 15 Pro Archive Info</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel input-panel">
+      <div class="panel-header">
+        <h2>1. Load IBKR Statement(s) Locally</h2>
+        <div class="actions-inline">
+          <button type="button" id="load-sample-btn" class="btn btn-secondary btn-sm">Load Synthetic Demo Flex XML</button>
+          <button type="button" id="clear-btn" class="btn btn-ghost btn-sm">Clear</button>
+        </div>
+      </div>
+
+      <div id="drop-zone" class="drop-zone" tabindex="0">
+        <input id="file-input" type="file" accept=".xml,.csv,.txt" multiple hidden />
+        <p class="drop-title">Drop IBKR Flex Query XML or Activity Statement CSV file(s) here</p>
+        <p class="drop-sub">Processed strictly inside local browser memory via WebAssembly. Multi-file selection supported.</p>
+        <button type="button" id="pick-file-btn" class="btn btn-secondary">Select File(s) from Disk</button>
+      </div>
+
+      <div id="loaded-files-list" class="file-chips"></div>
+
+      <details class="paste-box">
+        <summary>Or paste raw Flex XML / Activity CSV directly</summary>
+        <textarea id="paste-input" rows="6" placeholder="<FlexQueryResponse>...</FlexQueryResponse>"></textarea>
+      </details>
+
+      <div class="controls-grid">
+        <label class="field">
+          <span>Tax Year</span>
+          <input id="tax-year-input" type="number" min="2000" max="2099" placeholder="Auto-detect" />
+        </label>
+        <label class="field">
+          <span>Base Currency</span>
+          <select id="base-ccy-select">
+            <option value="">Auto (from statement)</option>
+            <option value="USD">USD</option>
+            <option value="CAD">CAD</option>
+            <option value="HKD">HKD</option>
+            <option value="GBP">GBP</option>
+            <option value="EUR">EUR</option>
+          </select>
+        </label>
+        <div class="field field-cta">
+          <button type="button" id="run-engine-btn" class="btn btn-primary btn-full">Run Deterministic Wasm Engine</button>
+        </div>
+      </div>
+
+      <div id="error-banner" class="alert alert-error hidden" role="alert"></div>
+      <div id="warnings-banner" class="alert alert-warn hidden"></div>
+    </section>
+
+    <section id="results-section" class="hidden">
+      <section class="summary-grid" aria-label="Tax and Asset Summary Cards">
+        <div class="summary-card">
+          <div class="card-title">FBAR Peak Balance (<span id="card-fbar-ccy">USD</span>)</div>
+          <div class="card-value" id="card-fbar-peak">--</div>
+          <div class="card-meta" id="card-fbar-meta">Peak date: --</div>
+        </div>
+        <div class="summary-card">
+          <div class="card-title">CRA T1135 Max Cost Amount</div>
+          <div class="card-value" id="card-t1135-max">--</div>
+          <div class="card-meta" id="card-t1135-meta">Pending local calculation</div>
+        </div>
+        <div class="summary-card">
+          <div class="card-title">FIFO vs. LIFO Realized P&amp;L</div>
+          <div class="card-value" id="card-pnl-main">--</div>
+          <div class="card-meta" id="card-pnl-meta">ST / LT breakdown</div>
+        </div>
+        <div class="summary-card">
+          <div class="card-title">Wash Sales Disallowed (IRS &sect;1091)</div>
+          <div class="card-value" id="card-wash-total">--</div>
+          <div class="card-meta" id="card-wash-meta">Code W adjustments</div>
+        </div>
+      </section>
+
+      <section class="panel export-bar">
+        <div>
+          <strong>Workpaper Exports</strong>
+          <div id="export-gate-hint" class="muted">Public demo shows 5 preview rows per schedule. Star/watch github.com/luxiaolei/ibkr-flex-xml-toolkit for Dec 15 Pro Archive release.</div>
+        </div>
+        <div class="export-buttons">
+          <button type="button" class="btn btn-secondary btn-sm export-btn" data-export="form8949FifoCsv">Form 8949 (FIFO) CSV</button>
+          <button type="button" class="btn btn-secondary btn-sm export-btn" data-export="form8949LifoCsv">Form 8949 (LIFO) CSV</button>
+          <button type="button" class="btn btn-secondary btn-sm export-btn" data-export="fbarDailyCsv">FBAR 365-Day CSV</button>
+          <button type="button" class="btn btn-secondary btn-sm export-btn" data-export="t1135Csv">CRA T1135 CSV</button>
+          <button type="button" class="btn btn-primary btn-sm export-btn" data-export="cpaAuditHtml">CPA Audit Report HTML</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-tab="form8949">IRS Form 8949 + Wash Sales</button>
+          <button type="button" class="tab-btn" data-tab="fbar">FBAR / Form 8938 Daily Curve</button>
+          <button type="button" class="tab-btn" data-tab="t1135">Canada CRA T1135</button>
+          <button type="button" class="tab-btn" data-tab="audit">Lot &amp; Engine Audit</button>
+        </div>
+
+        <div id="tab-form8949" class="tab-panel">
+          <div class="subbar">
+            <div class="lot-toggle">
+              <label><input type="radio" name="lot-method" value="FIFO" checked /> FIFO</label>
+              <label><input type="radio" name="lot-method" value="LIFO" /> LIFO</label>
+            </div>
+            <div id="form8949-count-note" class="muted"></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Account</th><th>Box</th><th>Term</th><th>Symbol</th>
+                  <th class="num">Qty</th><th>Acquired</th><th>Sold</th>
+                  <th class="num">Proceeds</th><th class="num">Basis</th>
+                  <th>Code</th><th class="num">Adj</th><th class="num">Net Gain/Loss</th>
+                  <th>Audit Notes</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-form8949"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="tab-fbar" class="tab-panel hidden">
+          <div class="subbar">
+            <div id="fbar-peak-breakdown-note" class="muted"></div>
+            <div id="fbar-count-note" class="muted"></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th><th>Base Ccy</th>
+                  <th class="num">Cash (Base)</th><th class="num">Securities (Base)</th>
+                  <th class="num">Net Value (Base)</th><th class="num">Gross Asset Value</th>
+                  <th>FX Snapshot</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-fbar"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="tab-t1135" class="tab-panel hidden">
+          <div class="subbar">
+            <div id="t1135-summary-note" class="muted"></div>
+            <div id="t1135-count-note" class="muted"></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Account</th><th>Symbol</th><th>Country</th><th>Ccy</th>
+                  <th class="num">Max Cost (Base)</th><th>Max Cost Date</th>
+                  <th class="num">Year-End Cost</th><th class="num">Year-End FMV</th>
+                  <th class="num">Gross Income</th><th class="num">Gain/Loss</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-t1135"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="tab-audit" class="tab-panel hidden">
+          <div id="audit-details" class="audit-box"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="unlock-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="unlock-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="unlock-modal-title">Full Export &amp; Archive Pack Launching December 15</h3>
+        <button type="button" id="close-unlock-btn" class="btn btn-ghost btn-sm" aria-label="Close">&times;</button>
+      </div>
+      <p class="muted">
+        Full CSV &amp; CPA Audit HTML unlock opens December 15. Until launch, run unlimited local previews right here or use the free MIT CLI toolkit on GitHub (`generate-sample-flex.mjs` + `audit-flex-xml.mjs`).
+      </p>
+
+      <div class="pricing-grid">
+        <div class="price-box">
+          <div class="price-tier">MIT Open-Source CLI (Live Now)</div>
+          <div class="price-num">$0</div>
+          <ul>
+            <li>Synthetic Flex XML generator</li>
+            <li>Zero-upload statement pre-flight check</li>
+            <li>Runs locally via Node.js</li>
+          </ul>
+          <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-secondary btn-full">Open GitHub Toolkit</a>
+        </div>
+        <div class="price-box price-box-pro">
+          <div class="price-tier">Cross-Border FBAR Archive Pro (Dec 15)</div>
+          <div class="price-num">From $49</div>
+          <ul>
+            <li>Unlimited multi-account FBAR high-water &amp; $10k aggregate tests</li>
+            <li>Full Form 8949 FIFO/LIFO + CRA T1135 CSVs</li>
+            <li>Dated local source archive + printable CPA Audit HTML</li>
+          </ul>
+          <a href="https://github.com/luxiaolei/ibkr-flex-xml-toolkit" target="_blank" rel="noopener" class="btn btn-primary btn-full">Watch Repo for Dec 15 Release</a>
+        </div>
+      </div>
+
+      <div class="activate-box hidden">
+        <input id="license-key-input" type="text" />
+        <button type="button" id="activate-key-btn">Activate</button>
+        <input id="worker-url-input" type="url" value="https://money-scout-cws-license.ab-claudecodegate.workers.dev" />
+        <div id="license-msg"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer container">
+    <div>Deterministic mathematical data-aggregation workpaper tool only. Not tax, accounting, or legal advice. For review by a licensed CPA/EA.</div>
+    <div>Licensor: IntelliFin Limited (Hong Kong) &middot; Aggregate liability strictly limited to software purchase price.</div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
