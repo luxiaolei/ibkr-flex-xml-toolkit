@@ -1,5 +1,7 @@
 # IBKR Flex Query XML Fixture Generator & Offline Tax Pre-Auditor
 
+**Live Interactive Browser Wasm Demo (Zero Bytes Uploaded)**: https://luxiaolei.github.io/ibkr-flex-xml-toolkit/
+
 Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
 ```bash
 git clone https://github.com/luxiaolei/ibkr-flex-xml-toolkit && cd ibkr-flex-xml-toolkit && node scripts/generate-sample-flex.mjs ./sample-ibkr-2025.xml --year 2025 --account U9001234 && node scripts/audit-flex-xml.mjs --file ./sample-ibkr-2025.xml
@@ -7,8 +9,8 @@ git clone https://github.com/luxiaolei/ibkr-flex-xml-toolkit && cd ibkr-flex-xml
 
 | Solution | PII Upload Required? | Coverage | Price |
 |---|---|---|---|
-| **IBKR Flex CLI (This Repo)** | No (100% offline Node.js) | Synthetic Flex fixtures + tax pre-flight checks | **Free (`MIT`)** |
-| **IBKR-ZeroTax Wasm (Launching Dec 15)** | No (100% local browser Wasm) | FinCEN FBAR peak, CRA T1135, 8949 FIFO/LIFO + Wash Sales | `$29` single year / `$49` multi-acct |
+| **IBKR Flex CLI & Live Wasm Preview** | No (100% offline browser/Node) | Synthetic Flex fixtures, FBAR 365-day peak, CRA T1135, 8949 | **Free (`MIT`)** |
+| **IBKR-ZeroTax Pro Archive (Dec 15)** | No (100% local browser Wasm) | Full multi-account FBAR Archive, T1135, 8949 FIFO/LIFO + Wash Sales | `From $49` (`$79` Cross-Border Archive Pro) |
 | Hosted Crypto/Broker Tax Portals | Yes (uploads raw trade PII) | Generic CSV only, often misses T1135/1091 | `$79-$199/yr` |
 
 ## Why Offline Zero-Upload Tools Matter for Cross-Border IBKR Investors
