@@ -1,6 +1,15 @@
-# IBKR Flex Query XML Test Generator & Offline Tax Pre-Flight Auditor
+# IBKR Flex Query XML Fixture Generator & Offline Tax Pre-Auditor
 
-> **Zero-Upload Offline CLI (MIT)** — Generate anonymized synthetic Interactive Brokers (IBKR) Flex Query XML fixtures and pre-flight check your real Flex XML exports (`FinCEN FBAR`, `CRA T1135`, `IRS Form 8949`, `Section 1091 Wash Sales`, corporate splits, and option assignments) 100% locally without uploading account PII to third-party SaaS servers.
+Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
+```bash
+git clone https://github.com/luxiaolei/ibkr-flex-xml-toolkit && cd ibkr-flex-xml-toolkit && node scripts/generate-sample-flex.mjs ./sample-ibkr-2025.xml --year 2025 --account U9001234 && node scripts/audit-flex-xml.mjs --file ./sample-ibkr-2025.xml
+```
+
+| Solution | PII Upload Required? | Coverage | Price |
+|---|---|---|---|
+| **IBKR Flex CLI (This Repo)** | No (100% offline Node.js) | Synthetic Flex fixtures + tax pre-flight checks | **Free (`MIT`)** |
+| **IBKR-ZeroTax Wasm (Launching Dec 15)** | No (100% local browser Wasm) | FinCEN FBAR peak, CRA T1135, 8949 FIFO/LIFO + Wash Sales | `$29` single year / `$49` multi-acct |
+| Hosted Crypto/Broker Tax Portals | Yes (uploads raw trade PII) | Generic CSV only, often misses T1135/1091 | `$79-$199/yr` |
 
 ## Why Offline Zero-Upload Tools Matter for Cross-Border IBKR Investors
 
@@ -12,7 +21,7 @@ Most tax tools ask you to upload raw broker statements containing your full acco
 
 ## Coming December 15, 2026: **IBKR-ZeroTax Wasm** (100% Browser WebAssembly Engine)
 
-We are shipping the deterministic **Rust → WebAssembly (`wasm32-unknown-unknown`)** workpaper engine that executes inside your local browser memory (verifiable in Chrome DevTools `F12` Network panel — **0 bytes leave your computer**), outputting:
+We are shipping the deterministic **Rust → WebAssembly (`wasm32-unknown-unknown`)** workpaper engine that executes inside your local browser memory (verifiable in Chrome DevTools `F12` Network panel: **0 bytes leave your computer**), outputting:
 - FinCEN FBAR 365-day USD curve & exact peak date
 - CRA T1135 max cost basis & year-end FMV schedule
 - IRS Form 8949 FIFO + LIFO + Section 1091 Wash Sale CSV workpapers for CPA review
@@ -38,4 +47,4 @@ More zero-server/developer utilities by **IntelliFin Limited** (HK):
 - [B2B Permits & SEC Form D MCP + n8n Workflows](https://github.com/luxiaolei/b2b-permits-formd-mcp-workflows)
 - [Meta Ad Library CSV Toolkit](https://github.com/luxiaolei/meta-ad-library-csv-toolkit) · [Amazon ASIN/BSR Auditor](https://github.com/luxiaolei/amazon-asin-bsr-fee-auditor)
 
-> *Workpaper tool disclaimer: Mathematical data-aggregation CLI/fixtures only — not tax, accounting, or legal advice.*
+> *Workpaper tool disclaimer: Mathematical data-aggregation CLI/fixtures only, not tax, accounting, or legal advice.*
