@@ -1,6 +1,10 @@
 # IBKR Flex Query XML Fixture Generator & Offline Tax Pre-Auditor
 
-**Live Interactive Browser Wasm Demo (Zero Bytes Uploaded)**: https://luxiaolei.github.io/ibkr-flex-xml-toolkit/
+<p align="center">
+  <a href="https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
+</p>
+
+**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**Dec 15 Archive Pro (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Cloud Portals](https://notes.intellifin.org/alternatives/ibkr-zerotax-wasm-vs-cloud-tax-portals/)
 
 Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
 ```bash
