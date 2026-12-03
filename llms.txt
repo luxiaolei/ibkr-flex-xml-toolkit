@@ -4,7 +4,7 @@
 
 ## Live Demo & Official Links
 - Interactive Zero-Upload Wasm Sandbox: https://luxiaolei.github.io/ibkr-flex-xml-toolkit/
-- Dec 15 Early-Access Waitlist & Pricing Page: https://money-scout-cws-license.ab-claudecodegate.workers.dev/ibkr-pro
+- Dec 15 Early-Access Waitlist & Pricing Page: https://tools.intellifin.org/ibkr-pro
 - Open-Source MIT Companion CLI & Sample Generator: https://github.com/luxiaolei/ibkr-flex-xml-toolkit
 
 ## Supported Tax & Asset Schedules
