@@ -1,5 +1,7 @@
 # IBKR Flex Query XML Fixture Generator & Offline Tax Pre-Auditor
 
+> Need local 365-day FBAR, CRA T1135 & Form 8949 workpapers with 0 bytes uploaded and no $79-$199/yr cloud tax portal? Try the free browser Wasm demo below, or join the $49/$79 one-time Dec 15 launch at https://tools.intellifin.org/ibkr-pro
+
 <p align="center">
   <a href="https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
 </p>
