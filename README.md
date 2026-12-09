@@ -1,12 +1,12 @@
 # IBKR Flex Query XML Fixture Generator & Offline Tax Pre-Auditor
 
-> Need local 365-day FBAR, CRA T1135 & Form 8949 workpapers with 0 bytes uploaded and no $79-$199/yr cloud tax portal? Try the free browser Wasm demo below, or join the $49/$79 one-time Dec 15 launch at https://tools.intellifin.org/ibkr-pro
+> Need local 365-day FBAR, CRA T1135 & Form 8949 workpapers with 0 bytes uploaded and no $79-$199/yr cloud tax portal? Try the live zero-upload Wasm engine at **https://myxauusd.com/ibkr/** or run the 24-point preflight checklist at **https://github.com/luxiaolei/ibkr-flex-query-tax-checklist** (`$0` preview, `$49`/`$79` optional one-time export).
 
 <p align="center">
-  <a href="https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
+  <a href="https://myxauusd.com/ibkr/"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
 </p>
 
-**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**Dec 15 Archive Pro (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Cloud Portals](https://notes.intellifin.org/alternatives/ibkr-zerotax-wasm-vs-cloud-tax-portals/)
+**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**myxauusd.com/ibkr/**](https://myxauusd.com/ibkr/) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://myxauusd.com/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
 
 Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
 ```bash
@@ -27,7 +27,7 @@ Most tax tools ask you to upload raw broker statements containing your full acco
 3. **Corporate Actions & Option Assignments** (`FS`/`RS` split-adjusted cost basis and option premium integration)
 4. **Canada CRA T1135 Max Cost Amount** in CAD (properly excluding Canadian-domiciled issuers)
 
-## Coming December 15, 2026: **IBKR-ZeroTax Wasm** (100% Browser WebAssembly Engine)
+## Live Engine: **IBKR-ZeroTax Wasm** (100% Browser WebAssembly Engine)
 
 We are shipping the deterministic **Rust → WebAssembly (`wasm32-unknown-unknown`)** workpaper engine that executes inside your local browser memory (verifiable in Chrome DevTools `F12` Network panel: **0 bytes leave your computer**), outputting:
 - FinCEN FBAR 365-day USD curve & exact peak date
