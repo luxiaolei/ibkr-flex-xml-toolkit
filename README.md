@@ -1,12 +1,12 @@
 # IBKR Flex Query XML Fixture Generator & Offline Tax Pre-Auditor
 
-> Need local 365-day FBAR, CRA T1135 & Form 8949 workpapers with 0 bytes uploaded and no $79-$199/yr cloud tax portal? Try the live zero-upload Wasm engine at **https://myxauusd.com/ibkr/** or run the 24-point preflight checklist at **https://github.com/luxiaolei/ibkr-flex-query-tax-checklist** (`$0` preview, `$49`/`$79` optional one-time export).
+Browser-based offline IBKR Flex XML auditor (runs locally, no file uploads): https://solvekit.si/ibkr/
 
 <p align="center">
-  <a href="https://myxauusd.com/ibkr/"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
+  <a href="https://solvekit.si/ibkr/"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
 </p>
 
-**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**myxauusd.com/ibkr/**](https://myxauusd.com/ibkr/) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://myxauusd.com/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
+**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**solvekit.si/ibkr/**](https://solvekit.si/ibkr/) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://solvekit.si/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
 
 Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
 ```bash
