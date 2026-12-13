@@ -3,10 +3,10 @@
 Browser-based offline IBKR Flex XML auditor (runs locally, no file uploads): https://solvekit.si/ibkr/
 
 <p align="center">
-  <a href="https://solvekit.si/ibkr/"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
+  <a href="https://solvekit.si/ibkr/?autorun=1"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
 </p>
 
-**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**solvekit.si/ibkr/**](https://solvekit.si/ibkr/) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://solvekit.si/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
+**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**Try Instant Browser Sample (`?autorun=1`)**](https://solvekit.si/ibkr/?autorun=1) | [**solvekit.si/ibkr/**](https://solvekit.si/ibkr/) | [**15s Chrome DevTools (`F12`) 0KB-Upload Proof**](https://x.com/TheSilverDoggy/status/2131899061724905933) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://solvekit.si/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
 
 Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
 ```bash
@@ -16,7 +16,7 @@ git clone https://github.com/luxiaolei/ibkr-flex-xml-toolkit && cd ibkr-flex-xml
 | Solution | PII Upload Required? | Coverage | Price |
 |---|---|---|---|
 | **IBKR Flex CLI & Live Wasm Preview** | No (100% offline browser/Node) | Synthetic Flex fixtures, FBAR 365-day peak, CRA T1135, 8949 | **Free (`MIT`)** |
-| **IBKR-ZeroTax Pro Archive (Dec 15)** | No (100% local browser Wasm) | Full multi-account FBAR Archive, T1135, 8949 FIFO/LIFO + Wash Sales | `From $49` (`$79` Cross-Border Archive Pro) |
+| **IBKR-ZeroTax Pro Archive (Live)** | No (100% local browser Wasm) | Full multi-account FBAR Archive, T1135, 8949 FIFO/LIFO + Wash Sales | `From $49` (`$79` Cross-Border Archive Pro) |
 | Hosted Crypto/Broker Tax Portals | Yes (uploads raw trade PII) | Generic CSV only, often misses T1135/1091 | `$79-$199/yr` |
 
 ## Why Offline Zero-Upload Tools Matter for Cross-Border IBKR Investors
@@ -34,7 +34,7 @@ We are shipping the deterministic **Rust → WebAssembly (`wasm32-unknown-unknow
 - CRA T1135 max cost basis & year-end FMV schedule
 - IRS Form 8949 FIFO + LIFO + Section 1091 Wash Sale CSV workpapers for CPA review
 
-*Follow [luxiaolei](https://github.com/luxiaolei) or join the [IBKR-ZeroTax Launch Waitlist](https://tools.intellifin.org/ibkr-pro) for the December 15 public Cloudflare Pages launch (`$49` Single-Account Pro / `$79` Cross-Border Archive Pro).*
+*Live now (`$0` instant sample / `$49` Single-Account Pro / `$79` Cross-Border Archive Pro one-time, no subscription): [**Run Sample Now**](https://solvekit.si/ibkr/?autorun=1) · [**Unlock Full Export**](https://tools.intellifin.org/ibkr-pro) · [**Watch 15s F12 0KB-Upload Proof**](https://x.com/TheSilverDoggy/status/2131899061724905933).*
 
 ## Quick Start (100% Offline CLI)
 
