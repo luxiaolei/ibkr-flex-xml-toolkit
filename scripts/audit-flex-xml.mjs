@@ -47,3 +47,5 @@ const summary = {
 };
 
 console.log(JSON.stringify(summary, null, 2));
+console.error("\nRun full Dec 31 wash-sale, 365-day FBAR & 8949 Wasm check in browser RAM (0 bytes uploaded):");
+console.error("  https://solvekit.si/ibkr/?autorun=1&utm_source=cli");

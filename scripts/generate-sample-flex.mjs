@@ -97,6 +97,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (opts.outPath) {
     writeFileSync(opts.outPath, xml, 'utf8');
     console.error(`Wrote synthetic IBKR Flex XML to ${opts.outPath}`);
+    console.error("Inspect Dec 31 wash sales & 365-day FBAR peaks locally (0 bytes uploaded): https://solvekit.si/ibkr/?autorun=1&utm_source=cli");
   } else {
     process.stdout.write(xml);
   }
