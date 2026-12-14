@@ -1,0 +1,29 @@
+{
+  "description": "Synthetic 3-lot USD security held in a Canadian non-registered account comparing FIFO vs Canadian Section 47 weighted-average ACB using Bank of Canada daily USD/CAD settlement rates (ordinary buy/sell lots; no corporate actions).",
+  "currency": "USD",
+  "fx_source": "Bank of Canada daily FXUSDCAD on settlement date",
+  "buys": [
+    { "settlement_date": "2026-09-16", "shares": 100, "usd_per_share": 10.00, "boc_usdcad": 1.3947 },
+    { "settlement_date": "2026-09-22", "shares": 50, "usd_per_share": 12.00, "boc_usdcad": 1.4064 },
+    { "settlement_date": "2026-09-24", "shares": 50, "usd_per_share": 14.00, "boc_usdcad": 1.4136 }
+  ],
+  "sale": {
+    "settlement_date": "2026-09-29",
+    "shares": 120,
+    "usd_per_share": 16.00,
+    "commission_usd": 5.00,
+    "boc_usdcad": 1.4188
+  },
+  "expected": {
+    "total_acb_cad": 3228.06,
+    "avg_acb_per_share_cad": 16.1403,
+    "proceeds_cad": 2724.10,
+    "commission_cad": 7.09,
+    "fifo_cost_cad": 1732.24,
+    "fifo_gain_cad": 984.77,
+    "ca_acb_cost_cad": 1936.84,
+    "ca_acb_gain_cad": 780.17,
+    "remaining_shares": 80,
+    "remaining_acb_cad": 1291.22
+  }
+}

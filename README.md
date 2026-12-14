@@ -6,7 +6,7 @@ Browser-based offline IBKR Flex XML auditor (runs locally, no file uploads): htt
   <a href="https://solvekit.si/ibkr/?autorun=1"><img src="./assets/ibkr_preview.gif" alt="IBKR-ZeroTax Rust Wasm Demo" width="760" /></a>
 </p>
 
-**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**Try Instant Browser Sample (`?autorun=1`)**](https://solvekit.si/ibkr/?autorun=1) | [**solvekit.si/ibkr/**](https://solvekit.si/ibkr/) | [**15s Chrome DevTools (`F12`) 0KB-Upload Proof**](https://x.com/TheSilverDoggy/status/2131899061724905933) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://solvekit.si/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
+**Live Interactive Zero-Upload Wasm App (0 Bytes Leave Chrome)**: [**Try Instant Browser Sample (`?autorun=1`)**](https://solvekit.si/ibkr/?autorun=1) | [**solvekit.si/ibkr/**](https://solvekit.si/ibkr/) | [**15s Chrome DevTools (`F12`) 0KB-Upload Proof**](https://x.com/TheSilverDoggy/status/2131899061724905933) | [**24-Point Flex XML Tax Checklist**](https://github.com/luxiaolei/ibkr-flex-query-tax-checklist) | [**Launch Hugging Face Space**](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo) ([Direct Wasm App](https://xiaoleilu-ibkr-flex-xml-wasm-demo.static.hf.space/) | [GitHub Pages Mirror](https://luxiaolei.github.io/ibkr-flex-xml-toolkit/)) · [**One-Time Tiers (`$9`/`$49`/`$79`)**](https://tools.intellifin.org/ibkr-pro) · [Local Wasm vs. Excel Comparison](https://solvekit.si/compare/ibkr-flex-query-xml-vs-manual-spreadsheet-tax-prep/)
 
 Generate an anonymized IBKR Flex XML fixture and audit FBAR, CRA T1135, Form 8949, and Wash Sales locally in 15 seconds (0 bytes uploaded):
 ```bash
@@ -34,7 +34,7 @@ We are shipping the deterministic **Rust → WebAssembly (`wasm32-unknown-unknow
 - CRA T1135 max cost basis & year-end FMV schedule
 - IRS Form 8949 FIFO + LIFO + Section 1091 Wash Sale CSV workpapers for CPA review
 
-*Live now (`$0` instant sample / `$49` Single-Account Pro / `$79` Cross-Border Archive Pro one-time, no subscription): [**Run Sample Now**](https://solvekit.si/ibkr/?autorun=1) · [**Unlock Full Export**](https://tools.intellifin.org/ibkr-pro) · [**Watch 15s F12 0KB-Upload Proof**](https://x.com/TheSilverDoggy/status/2131899061724905933).*
+*Live now (`$0` instant XML / CSV sample, `$9` 1-Run Snapshot, `$49` Single-Account Pro, `$79` Cross-Border Archive Pro one-time, no subscription): [**Run Sample Now**](https://solvekit.si/ibkr/?autorun=1) · [**Unlock Full Export**](https://tools.intellifin.org/ibkr-pro) · [**Watch 15s F12 0KB-Upload Proof**](https://x.com/TheSilverDoggy/status/2131899061724905933).*
 
 ## Quick Start (100% Offline CLI)
 
@@ -48,6 +48,12 @@ Includes multi-lot MSFT FIFO/LIFO divergence, TSLA 30-day forward wash sale, NVD
 ```bash
 node scripts/audit-flex-xml.mjs --file ./sample-ibkr-2025.xml
 ```
+
+### 3. Verify Canada Section 47 Weighted-Average ACB vs FIFO Vector (Fixture C)
+```bash
+node scripts/verify-ca-acb.mjs fixtures/canada_acb_3lot_vector.json
+```
+Reproduces why copying IBKR FIFO (`C$984.77` gain) overstates Canadian Schedule 3 gains versus Section 47 weighted-average CAD ACB (`C$780.17` gain) using Bank of Canada daily settlement USD/CAD rates across three synthetic lots (ordinary buy/sell lots; corporate actions are outside this simplified vector).
 
 ---
 More zero-server/developer utilities by **IntelliFin Limited** (HK):
